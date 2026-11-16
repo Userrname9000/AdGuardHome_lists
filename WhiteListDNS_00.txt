@@ -1545,6 +1545,7 @@ SteamStat.us^
 SteamUserContent.com^
 TzatZikiWeeb.moe^
 SteamStatus.schelstraete.org^
+decky-extended-plugins.beallio.com^
 ##############################
 ######☁️Huawei + Honor📱:#####
 ##############################
