@@ -236,6 +236,7 @@ cdn.StrapSCO.com^
 cdn.TrackJS.com^
 cdn2site.com^
 cdn3.Optimizely.com^
+cdn.securitylab.ru^
 CDN77.com^
 CDN77.org^
 Cachefly.net^
