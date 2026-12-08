@@ -542,6 +542,7 @@ Mooo.com^
 Mux.com^
 MyCDN.ink^
 MyCDN.video^
+nasa.gov^
 NameCheap.com^
 NameShield.com^
 NcSc.Gov.uk
