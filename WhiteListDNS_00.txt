@@ -1470,6 +1470,7 @@ WireSock.net^
 Warp-generator.Workers.dev^
 Warp-generation.Vercel.app^
 Warp-generator.GitHub.io^
+sentinelone.net^
 ##############################
 #######🏴‍☠️Torrents🗃️:#########
 ##############################
